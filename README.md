@@ -10,16 +10,16 @@
 
 ---
 
-## 🚀 Current Status
+##  Current Status
 
-- 🔭 **Currently building:** [PathWeaver AI](https://github.com/Ayush-DSAI/PathWeaver-AI), a gamified, LLM-powered learning platform with skill trees
-- 🌱 **Deepening:** Imbalanced learning (SMOTE variants), ML evaluation methodology, and scalable data pipelines
-- 👯 **Open to collaborating on:** Applied ML, data-driven backends, and hackathon-style full-stack projects
-- ⚡ **Fun fact:** I co-produced a short film, *"Beyond The Resume"*, that took runners-up at my college fest 🎬
+-  **Currently building:** [PathWeaver AI](https://github.com/Ayush-DSAI/PathWeaver-AI), a gamified, LLM-powered learning platform with skill trees
+-  **Deepening:** Imbalanced learning (SMOTE variants), ML evaluation methodology, and scalable data pipelines
+-  **Open to collaborating on:** Applied ML, data-driven backends, and hackathon-style full-stack projects
+-  **Fun fact:** I co-produced a short film, *"Beyond The Resume"*, that took runners-up at my college fest 🎬
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -60,13 +60,13 @@
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
 | Project | Problem / Impact | Tech Stack | Repo |
 |:--------|:-----------------|:-----------|:-----|
 | **Credit Card Fraud Detection & ML Study** | Compared resampling methods on 284,807 transactions with 0.17% fraud; LightGBM + SMOTE reached **0.823 test PR-AUC**, catching 106 of 142 frauds with only 3 false alarms | `Python` `LightGBM` `Scikit-Learn` `SMOTE` | [🔗 View]((https://github.com/RavenKing45/ML_Project2026)) |
 | **PathWeaver AI** | Gamified learning platform that turns curricula into game mechanics and adaptive skill trees, with real-time progress tracking and automated feedback loops | `React` `Vite` `Python` `LLM` | [🔗 View](https://github.com/Ayush-DSAI/PathWeaver-AI) |
-| **GeoSift** 🥉 | Relocation and travel decision engine built on large geographic and statistical datasets; **3rd place at a college hackathon** | `FastAPI` `Node.js` `Vite` `MySQL` | [🔗 View](https://github.com/Ayush-DSAI/GeoSift) |
+| **GeoSift**  | Relocation and travel decision engine built on large geographic and statistical datasets; **3rd place at a college hackathon** | `FastAPI` `Node.js` `Vite` `MySQL` | [🔗 View](https://github.com/Ayush-DSAI/GeoSift) |
 
 ---
 
@@ -91,7 +91,7 @@
 
 <div align="center">
 
-### 🤝 Let's Connect
+###  Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-gochhayat-46927b381/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ayushgochhayat)
